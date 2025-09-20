@@ -1,0 +1,3 @@
+cd /d/GitHub_Dev/fullstack_app
+npm i -D npm-run-all
+npm run dev
